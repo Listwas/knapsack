@@ -43,7 +43,7 @@ Contain a single integer representing the known optimal value.
 ```
 python main.py
 ```
-Runs a set of predefined experiments on datasets in `daneAG/` directory.
+Runs a predefined experiment on datasets in `daneAG/` directory.
 
 
 ## Run a single experiment
@@ -70,5 +70,5 @@ run_experiment(
 ```
 hist_<dataset_name>_<selection>_<crossover>_cr<cr>_mr<mr>.txt
 ```
-- Example outputs can be found in `tests/` directory, including tests/test.txt, which shows how the script output looks during execution.
+- Example outputs can be found in `tests/` directory, including [tests/tests.txt](tests/tests.txt), which shows how the script output looks during execution.
 
